@@ -1,0 +1,376 @@
+body {
+  font-family: helvetica;
+  background-color: black;
+  overflow-x: hidden;
+  white-space: nowrap;
+}
+
+/*
+red - #F57264
+white - #FFEDED
+pink - #FFBECA
+*/
+
+
+.red {
+  color: #F57264;
+  font-size: 65px;
+  position: absolute;
+  top: 20px;
+  animation: move 12s linear infinite;
+  opacity: 0;
+  animation-fill-mode: backwards;
+}
+
+.pink {
+  color: #FFBECA;
+  font-size: 51px;
+  position: absolute;
+  animation: move 10s linear infinite;
+  animation-delay: 6s;
+  opacity: 0;
+  animation-fill-mode: backwards;
+}
+
+.white {
+  color: #FFEDED;
+  font-size: 40px;
+  top: 120px;
+  position: absolute;
+  animation: move 10s linear infinite;
+  animation-delay: 13s;
+  opacity: 0;
+  animation-fill-mode: backwards;
+}
+
+
+.red1 {
+  color: #F57264;
+  font-size: 69px;
+  position: absolute;
+  top: 32px;
+  animation: move 5s linear infinite;
+  animation-delay: 6.7s;
+  opacity: 0;
+  animation-fill-mode: backwards;
+}
+
+.pink1 {
+  color: #FFBECA;
+  font-size: 55px;
+  position: absolute;
+  top: 49px;
+  animation: move 7s linear infinite;
+  animation-delay: 15s;
+  opacity: 0;
+  animation-fill-mode: backwards;
+}
+
+.white1 {
+  color: #FFEDED;
+  font-family: times new roman;
+  font-size: 53px;
+  top: 255px;
+  position: absolute;
+  animation: move 11s linear infinite;
+  animation-delay: 12.7s;
+  opacity: 0;
+  animation-fill-mode: backwards;
+}
+
+.red2 {
+  color: #F57264;
+  font-size: 49px;
+  position: absolute;
+  top: 167px;
+  animation: move 7s linear infinite;
+  animation-delay: 9s;
+  opacity: 0;
+  animation-fill-mode: backwards;
+}
+
+.pink2 {
+  color: #FFBECA;
+  font-size: 59px;
+  position: absolute;
+  top: 133px;
+  animation: move 8s linear infinite;
+  animation-delay: 2s;
+  opacity: 0;
+  animation-fill-mode: backwards;
+}
+
+.white2 {
+  color: #FFEDED;
+  font-size: 67px;
+  top: 128px;
+  position: absolute;
+  animation: move 5s linear infinite;
+  animation-delay: 9s;
+  opacity: 0;
+  animation-fill-mode: backwards;
+}
+
+
+.red3 {
+  color: #F57264;
+  font-size: 53px;
+  position: absolute;
+  top: 212px;
+  animation: move 6s linear infinite;
+  animation-delay: 12s;
+  opacity: 0;
+  animation-fill-mode: backwards;
+}
+
+.pink3 {
+  color: #FFBECA;
+  font-size: 53px;
+  position: absolute;
+  top: 237px;
+  animation: move 5s linear infinite;
+  animation-delay: 5s;
+  opacity: 0;
+  animation-fill-mode: backwards;
+}
+
+.white3 {
+  color: #FFEDED;
+  font-size: 49px;
+  top: 184px;
+  position: absolute;
+  animation: move 10s linear infinite;
+  animation-delay: 4s;
+  opacity: 0;
+  animation-fill-mode: backwards;
+}
+
+
+.red4 {
+  color: #F57264;
+  font-size: 65px;
+  position: absolute;
+  top: 72px;
+  animation: move 4.5s linear infinite;
+  animation-delay: 18s;
+  opacity: 0;
+  animation-fill-mode: backwards;
+}
+
+.pink4 {
+  color: #FFBECA;
+  font-size: 69px;
+  position: absolute;
+  top: 283px;
+  animation: move 5s linear infinite;
+  animation-delay: 7s;
+  opacity: 0;
+  animation-fill-mode: backwards;
+}
+
+.white4 {
+  color: #FFEDED;
+  font-size: 49px;
+  top: 299px;
+  position: absolute;
+  animation: move 11s linear infinite;
+  animation-delay: 14s;
+  opacity: 0;
+  animation-fill-mode: backwards;
+}
+
+
+.red5 {
+  color: #F57264;
+  font-size: 54px;
+  position: absolute;
+  top: 312px;
+  animation: move 8s linear infinite;
+  animation-delay: 12s;
+  opacity: 0;
+  animation-fill-mode: backwards;
+}
+
+.pink5 {
+  color: #FFBECA;
+  font-size: 65px;
+  position: absolute;
+  top: 324px;
+  animation: move 5s linear infinite;
+  animation-delay: 3s;
+  opacity: 0;
+  animation-fill-mode: backwards;
+}
+
+.white5 {
+  color: #FFEDED;
+  font-size: 43px;
+  top: 351px;
+  position: absolute;
+  animation: move 7s linear infinite;
+  animation-delay: 6s;
+  opacity: 0;
+  animation-fill-mode: backwards;
+}
+
+
+.red6 {
+  color: #F57264;
+  font-size: 71px;
+  position: absolute;
+  top: 389px;
+  animation: move 10s linear infinite;
+  animation-delay: 5s;
+  opacity: 0;
+  animation-fill-mode: backwards;
+}
+
+.pink6 {
+  color: #FFBECA;
+  font-size: 65px;
+  position: absolute;
+  top: 422px;
+  animation: move 7s linear infinite;
+  animation-delay: 5s;
+  opacity: 0;
+  animation-fill-mode: backwards;
+}
+
+.white6 {
+  color: #FFEDED;
+  font-size: 58px;
+  top: 410px;
+  position: absolute;
+  animation: move 8s linear infinite;
+  animation-delay: 1s;
+  opacity: 0;
+  animation-fill-mode: backwards;
+}
+
+
+.red7 {
+  color: #F57264;
+  font-size: 70px;
+  position: absolute;
+  top: 453px;
+  animation: move 8s linear infinite;
+  animation-delay: 7s;
+  opacity: 0;
+  animation-fill-mode: backwards;
+}
+
+.pink7 {
+  color: #FFBECA;
+  font-size: 57px;
+  position: absolute;
+  top: 476px;
+  animation: move 8.5s linear infinite;
+  animation-delay: 1.5s;
+  opacity: 0;
+  animation-fill-mode: backwards;
+}
+
+.white7 {
+  color: #FFEDED;
+  font-family: times new roman;
+  font-size: 67px;
+  top: 490px;
+  position: absolute;
+  animation: move 6s linear infinite;
+  animation-delay: 9s;
+  opacity: 0;
+  animation-fill-mode: backwards;
+}
+
+
+
+.red8 {
+  color: #F57264;
+  font-family: times new roman;
+  font-size: 62px;
+  position: absolute;
+  top: 599px;
+  animation: move 5.1s linear infinite;
+  animation-delay: 10.2s;
+  opacity: 0;
+  animation-fill-mode: backwards;
+}
+
+.pink8 {
+  color: #FFBECA;
+  font-size: 48px;
+  position: absolute;
+  top: 554px;
+  animation: move 4.7s linear infinite;
+  animation-delay: 9.1s;
+  opacity: 0;
+  animation-fill-mode: backwards;
+}
+
+.white8 {
+  color: #FFEDED;
+  font-size: 70px;
+  top: 582px;
+  position: absolute;
+  animation: move 10s linear infinite;
+  animation-delay: 4.2s;
+  opacity: 0;
+  animation-fill-mode: backwards;
+}
+
+
+
+
+
+.red9 {
+  color: #F57264;
+  font-size: 65px;
+  position: absolute;
+  top: 419px;
+  animation: move 12.3s linear infinite;
+  animation-delay: 1.2s;
+  opacity: 0;
+  animation-fill-mode: backwards;
+}
+
+.pink9 {
+  color: #FFBECA;
+  font-size: 65px;
+  position: absolute;
+  top: 1px;
+  animation: move 6.3s linear infinite;
+  animation-delay: 2.5s;
+  opacity: 0;
+  animation-fill-mode: backwards;
+}
+
+.white9 {
+  color: #FFEDED;
+  font-size: 65px;
+  top: 359px;
+  position: absolute;
+  animation: move 9.1s linear infinite;
+  animation-delay: 3.6s;
+  opacity: 0;
+  animation-fill-mode: backwards;
+}
+
+
+
+
+
+@keyframes move {
+    from {
+        right: -30%;
+        opacity: 1;
+    }
+
+    to {
+        right: 150%;
+        opacity: 1;
+    }
+}
+
+
+
+
